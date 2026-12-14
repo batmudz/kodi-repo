@@ -109,4 +109,25 @@
 		<description lang="en_US">Nimbus Plus Skin by adamsbuilds, a fork of the Nimbus skin by Ivar Brandt.</description>
 	</extension>
 </addon>
+  <addon id="plugin.video.listbee" name="ListBee" version="14.0.0" provider-name="batmudz">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0"/>
+      <import addon="script.module.dateutil" version="2.8.2"/>
+      <import addon="script.module.chardet" version="5.1.0"/>
+      <import addon="inputstream.adaptive" optional="true"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">ListBee</summary>
+      <description lang="en_GB">NL, BE and UK lists. No EPG and no IPTV-ORG logos. Separate from Playlist Bee so that addon's updates do not replace this one.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-or-later</license>
+      <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+      </assets>
+    </extension>
+  </addon>
 </addons>
